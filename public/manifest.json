@@ -1,0 +1,16 @@
+{
+  "name": "SkillSet AI - Intelligent RPL Platform",
+  "short_name": "SkillSet AI",
+  "description": "AI-Assisted Recognition of Prior Learning Platform (SIH26242)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#142B4A",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
